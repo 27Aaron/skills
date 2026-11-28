@@ -2,7 +2,6 @@
 name: git-commit
 description: Write, review, or fix Git commit messages (including commitlint errors), and create or amend commits when explicitly asked. Not for PR titles or descriptions.
 metadata:
-  author: Aaron
   version: "2.0.0"
 ---
 

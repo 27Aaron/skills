@@ -2,7 +2,6 @@
 name: postgres-engineering
 description: Design, implement, or review PostgreSQL schemas, SQL, indexes, migrations, RLS, and transactions; diagnose slow queries, lock waits, connection exhaustion, and vacuum issues. Covers Supabase's database layer. Not for other databases or app-only design.
 metadata:
-  author: Aaron
   version: "1.0.0"
 ---
 

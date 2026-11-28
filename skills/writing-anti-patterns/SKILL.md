@@ -2,7 +2,6 @@
 name: writing-anti-patterns
 description: Catch and fix common AI-writing failures — empty claims, fabricated or unlabeled numbers, filler structure, unsourced facts, corporate tone, Chinese AI clichés, overwrought or hollow prose, and decorative visuals — and match a writer's voice from samples. Use when writing or editing copy, blog posts, articles, or any prose.
 metadata:
-  author: Aaron
   version: "2.0.0"
 ---
 
