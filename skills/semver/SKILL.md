@@ -2,7 +2,6 @@
 name: semver
 description: Decide release version numbers per Semantic Versioning 2.0.0 — MAJOR/MINOR/PATCH bumps, 0.y.z initial development, when to ship 1.0.0, pre-release and build metadata, precedence, and deprecation policy. Use whenever the user asks what version a change warrants, whether a change is breaking, or how to version or tag a release. For changelogs and release notes, use changelog. Not for dependency range syntax like `^1.2` or `~1.2.3`.
 metadata:
-  author: Aaron
   version: "1.0.0"
 ---
 

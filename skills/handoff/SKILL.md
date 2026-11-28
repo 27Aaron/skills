@@ -4,7 +4,6 @@ description: Compact the current conversation into a handoff document for anothe
 argument-hint: "What will the next session be used for?"
 disable-model-invocation: true
 metadata:
-  author: Aaron
   version: "1.0.0"
 ---
 

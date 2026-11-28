@@ -2,7 +2,6 @@
 name: changelog
 description: Write, update, review, or cut releases from a CHANGELOG.md following Keep a Changelog — entry types (Added, Changed, Deprecated, Removed, Fixed, Security), the Unreleased section, ISO dates, and yanked releases. Use whenever the user mentions changelogs, release notes, or documenting what changed in a version. For version numbers, use semver. Not for commit messages or PR descriptions.
 metadata:
-  author: Aaron
   version: "1.0.0"
 ---
 
