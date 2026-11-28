@@ -2,8 +2,6 @@
 name: grill-me
 description: A relentless interview to sharpen a plan or design.
 disable-model-invocation: true
-metadata:
-  version: "1.0.0"
 ---
 
 Interview the user relentlessly until you reach a shared understanding. Map the plan as a **design tree**: every decision branches into the decisions that hang off it.

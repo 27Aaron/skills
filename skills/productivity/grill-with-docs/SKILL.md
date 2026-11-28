@@ -2,8 +2,6 @@
 name: grill-with-docs
 description: A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.
 disable-model-invocation: true
-metadata:
-  version: "1.0.0"
 ---
 
 Interview the user relentlessly until you reach a shared understanding, with the grill-me method: map the plan as a **design tree**, work it in **rounds** of frontier questions (numbered, each with your recommended answer, worded so "yes" accepts it), find facts yourself instead of asking the user, and stop only when the frontier is empty and nothing is silently assumed.
