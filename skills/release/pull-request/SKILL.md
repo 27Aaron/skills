@@ -1,9 +1,9 @@
 ---
 name: pull-request
-description: Write or review PR branch names, titles, and descriptions, and create, update, or merge GitHub PRs when asked. For commit messages alone, use git-commit.
+description: Write or review PR branch names, titles, and descriptions, and create, update, or merge GitHub PRs when asked. For commit messages alone, use git-commit; for reviewing a PR's code, use review.
 metadata:
   author: Aaron
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Pull Request
@@ -22,6 +22,7 @@ Follow user instructions first, then repo rules (`AGENTS.md`, `CONTRIBUTING`, PR
 - Base: the user's choice, else the repo's default branch. In a fork, `origin` may not be the upstream.
 - Describe the whole branch, not the last commit: `git diff --stat <base>...HEAD` and `git diff <base>...HEAD`.
 - Uncommitted changes aren't part of the PR unless the user asks to include them.
+- On conflicts with the base, ask before rebasing or merging the base in — both rewrite the diff reviewers have already seen. Never force-push unless asked.
 
 ## Branch name
 
@@ -75,10 +76,10 @@ Use the repo's PR template if present and fill every required section. Otherwise
      --title "<title>" --body-file <file>
    ```
 5. To update, read the current body first (`gh pr view <n> --json title,body`), then `gh pr edit <n> --title … --body-file …`, preserving others' content.
-6. Use `--draft` when work is unfinished or needs discussion.
+6. Use `--draft` when work is unfinished or needs discussion; flip to ready with `gh pr ready <n>` when it's done.
 7. Verify with `gh pr view <n>` and report the URL.
 
-**Reviews**: fix in-scope feedback, push, and reply. List out-of-scope suggestions as follow-ups instead of expanding the PR.
+**Reviews**: fix in-scope feedback, push, and reply. List out-of-scope suggestions as follow-ups instead of expanding the PR. To perform a review of someone else's PR or a diff — findings, evidence, no prescribed fixes — use the review skill.
 
 **Merge** (only when asked): confirm required checks and approvals pass on the latest head (`gh pr checks <n>`), then merge with the repo's method. Auto-merge or a merge queue isn't merged yet. Delete the branch only after the merge is confirmed.
 
