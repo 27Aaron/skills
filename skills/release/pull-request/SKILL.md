@@ -2,6 +2,7 @@
 name: pull-request
 description: Write or review PR branch names, titles, and descriptions, and create, update, or merge GitHub PRs when asked. For commit messages alone, use git-commit.
 metadata:
+  author: Aaron
   version: "2.0.0"
 ---
 

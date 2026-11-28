@@ -2,6 +2,7 @@
 name: rest-api-design
 description: Design, review, or implement REST API contracts — resources, HTTP methods and status codes, errors, pagination, filtering, auth, idempotency, rate limits, and versioning. Not for GraphQL, gRPC, or just calling an existing API.
 metadata:
+  author: Aaron
   version: "2.0.0"
 ---
 

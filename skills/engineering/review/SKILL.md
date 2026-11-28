@@ -1,8 +1,6 @@
 ---
 name: review
 description: Review a diff or pull request — check out the revision, run the repo's own checks, and report only findings whose mechanism, contract, and impact are all confirmed. Use when asked to review code, a PR, or a diff. Not for writing the PR text (pull-request), commit messages (git-commit), or applying the fixes.
-metadata:
-  version: "1.0.0"
 ---
 
 # Review
